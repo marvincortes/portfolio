@@ -177,7 +177,6 @@ function ExperienceSection() {
         "Deployment Date: May 25, 2026.",
         "Removing site Date: June 5, 2026.",
       ],
-      link: "https://www.enrollment.space"
     },
     
     {
@@ -196,8 +195,9 @@ function ExperienceSection() {
       details: [
         "Developed and deployed a web application, custom designed for mobile view to help farmers manage farm production records efficiently. The system streamlines record-keeping by enabling users to track production data, monitor farm outputs, and organize important farm information.",
         "Deployment Date: June 5, 2026.",
+        "Removing site Date: Dec 13, 2026.",
       ],
-      link: "https://erickjan.xyz/"
+      
     },
 
     {
@@ -206,8 +206,29 @@ function ExperienceSection() {
       details: [
         "Landing page for the MLBB contents FUN and GAMES",
         "Deployment Date: July 26, 2026.",
+        "Removing site Date: Dec 13, 2026.",
       ],
-      link: "https://www.mythsmainit.site/"
+      
+    },
+    {
+      id: "22",
+      title: "Serverless Expense & Income Tracker",
+      details: [
+        "Developed and deployed a serverless financial management system using JavaScript, Cloudflare Workers, and D1, featuring secure authentication, income and expense tracking, and financial analytics.",
+        "Deployment Date: Dec 19, 2026.",
+      ],
+       link: "https://www.erickjan.xyz/"
+      
+    },
+     {
+      id: "23",
+      title: "Dota 2 Statistics & Analytics Platform",
+      details: [
+        "Developed and deployed a Dota 2 statistics platform using JavaScript, integrating Steam and OpenDota APIs to display player statistics, match history, hero analytics, and gaming data.",
+        "Deployment Date: Dec 14, 2026.",
+      ],
+       link: "https://www.mythsmainit.site/"
+      
     },
   ];
 
