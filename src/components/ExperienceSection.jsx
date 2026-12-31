@@ -125,10 +125,10 @@ function ExperienceSection() {
     },
     {
       id: "13",
-      title: "Python Programming Language and Django Framework",
+      title: "Django Framework Training",
       details: [
-        "Studied Python Programming Language and the Django Framework",
-        "6 months of study under Mentor Reiljun, a Fullstack Developer Master.",
+        "Started my Django journey through Mentor Reiljun's bootcamp, focusing on hands-on web development training.",
+        "Undertook six months of dedicated study and practical experience under the mentorship of Reiljun, a Full-Stack Developer.",
         "2022",
       ],
     },
@@ -139,7 +139,9 @@ function ExperienceSection() {
         "Web Developer and Contributor at Partsman",
         " A vehicle parts platform offering a one-stop-shop for premium vehicle parts, genuine parts, and aftermarket parts. Davao City",
         "2022 to 2023",
+         "Visit their Facebook page.",
       ],
+       link: "https://www.facebook.com/partsmanplatform"
     },
     {
       id: "15",
@@ -163,7 +165,7 @@ function ExperienceSection() {
       title: "Farm Solutions",
       details: [
         "Created a system program for Farm Production Records (personal project and use).",
-        "Built using Python, Django, and Postgre.",
+        "June 25, 2025",
       ],
     },
     {
@@ -173,17 +175,70 @@ function ExperienceSection() {
         "Deployed and configured a production-ready Laravel enrollment system on a cloud VPS server, including Linux server setup, DNS, SSL, and production hosting.",
         "Project Owner: Ivan Entrina a 2nd year college, I.T. student.",
         "Deployment Date: May 25, 2026.",
+        "Removing site Date: June 5, 2026.",
       ],
-      link: "https://www.enrollment.space"
     },
     
     {
       id: "19",
       title: "Frontend ReactJS ",
       details: [
-        "Currently practicing these React Framework (JavaScript's)",
+        "Exploring and practicing these React Framework (JavaScript's)",
+        "This portfolio page made by React",
         "Date: May 29, 2026.",
       ],
+    },
+
+    {
+      id: "20",
+      title: "Django-Based Farm Records System",
+      details: [
+        "Developed and deployed a web application, custom designed for mobile view to help farmers manage farm production records efficiently. The system streamlines record-keeping by enabling users to track production data, monitor farm outputs, and organize important farm information.",
+        "Deployment Date: June 5, 2026.",
+        "Removing site Date: Dec 13, 2026.",
+      ],
+      
+    },
+
+    {
+      id: "21",
+      title: "mythsmainit.site",
+      details: [
+        "Landing page for the MLBB contents FUN and GAMES",
+        "Deployment Date: July 26, 2026.",
+        "Removing site Date: Dec 13, 2026.",
+      ],
+      
+    },
+    {
+      id: "22",
+      title: "Serverless Expense & Income Tracker",
+      details: [
+        "Developed and deployed a serverless financial management system using JavaScript, Cloudflare Workers, and D1, featuring secure authentication, income and expense tracking, and financial analytics.",
+        "Deployment Date: Dec 19, 2026.",
+      ],
+       link: "https://www.erickjan.xyz/"
+      
+    },
+     {
+      id: "23",
+      title: "Dota 2 Statistics & Analytics Platform",
+      details: [
+        "Developed and deployed a Dota 2 statistics platform using JavaScript, integrating Steam and OpenDota APIs to display player statistics, match history, hero analytics, and gaming data.",
+        "Deployment Date: Dec 14, 2026.",
+      ],
+       link: "https://www.mythsmainit.site/"
+      
+    },
+     {
+      id: "24",
+      title: "Farm Management System (Django to JS)",
+      details: [
+        "Migrated a Django-based Farm Management System to JavaScript and deployed it as a serverless application using Cloudflare Workers, D1, and Tailwind CSS. Features include secure authentication, farm production and laborer management, income and expense tracking, and financial analytics.",
+        "Deployment Date: Dec 25, 2026.",
+      ],
+       link: "https://farm.marvincortes.xyz/"
+      
     },
   ];
 
@@ -200,14 +255,14 @@ function ExperienceSection() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
   {displayedExperiences.map((exp) => (
     <div key={exp.id} className="flex space-x-6 mt-10">
-            <h1 className="text-3xl text-gray-700">
+            <h1 className="text-gray-700">
               {exp.id}
             </h1>
 
             <span className="w-20 h-0.5 bg-gray-300 mt-5"></span>
 
             <div>
-              <h1 className="text-3xl mb-5 text-gray-700">
+              <h1 className=" mb-4 text-gray-700">
                 {exp.title}
               </h1>
 
@@ -224,7 +279,7 @@ function ExperienceSection() {
                 href={exp.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-block text-blue-600 hover:underline"
+                className="mt-1 inline-block text-blue-600 hover:underline"
               >
                 - You can visit here →
               </a>
