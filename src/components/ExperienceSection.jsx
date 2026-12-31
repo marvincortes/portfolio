@@ -230,6 +230,16 @@ function ExperienceSection() {
        link: "https://www.mythsmainit.site/"
       
     },
+     {
+      id: "24",
+      title: "Farm Management System (Django to JS)",
+      details: [
+        "Migrated a Django-based Farm Management System to JavaScript and deployed it as a serverless application using Cloudflare Workers, D1, and Tailwind CSS. Features include secure authentication, farm production and laborer management, income and expense tracking, and financial analytics",
+        "Deployment Date: Dec 25, 2026.",
+      ],
+       link: "https://farm.marvincortes.xyz/"
+      
+    },
   ];
 
   const displayedExperiences = experiences.slice(0, visibleCount);
